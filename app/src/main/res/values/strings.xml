@@ -1,0 +1,86 @@
+<resources>
+    <string name="app_name">CustomerDirectoryAss</string>
+
+    // UI Strings
+    <string name="customer_directory_title">Customer Directory</string>
+    <string name="city_spinner_text">City</string>
+
+    <string name="tv_name">Customer Name</string>
+    <string name="tv_city">City</string>
+    <string name="tv_phone">Phone</string>
+    <string name="tv_email">Email</string>
+    <string name="tv_website">Website</string>
+
+    <string name="call_button_text">Call</string>
+    <string name="whatsapp_button_text">WhatsApp</string>
+    <string name="email_button_text">Email</string>
+    <string name="website_button_text">Open Website</string>
+
+
+
+
+    // Customer Names
+    <string-array name="customer_names">
+        <item>Ahmad Khalil</item>
+        <item>Rania Saad</item>
+        <item>Omar Nasser</item>
+        <item>Layla Haddad</item>
+        <item>Karim Mansour</item>
+        <item>Sofia Karam</item>
+        <item>Luna Matar</item>
+        <item>Joe Mikhael</item>
+        <item>Lana Khalil</item>
+    </string-array>
+
+    // Customer Cities
+    <string-array name="customer_cities">
+        <item>Beirut</item>
+        <item>Tripoli</item>
+        <item>Byblos</item>
+        <item>Beirut</item>
+        <item>Tripoli</item>
+        <item>Byblos</item>
+        <item>Beirut</item>
+        <item>Tripoli</item>
+        <item>Beirut</item>
+    </string-array>
+
+    // Customer Phobes
+    <string-array name="customer_phones">
+        <item>+96170111222</item>
+        <item>+96171122334</item>
+        <item>+96176333445</item>
+        <item>+96170123456</item>
+        <item>+96178987654</item>
+        <item>+96171234567</item>
+        <item>+96172345678</item>
+        <item>+96173456789</item>
+        <item>+96174567890</item>
+    </string-array>
+
+    // Customer Emails
+    <string-array name="customer_emails">
+        <item>ahmad@example.com</item>
+        <item>rania@example.com</item>
+        <item>omar@example.com</item>
+        <item>layla@example.com</item>
+        <item>karim@example.com</item>
+        <item>sofia@example.com</item>
+        <item>luna@example.com</item>
+        <item>joe@example.com</item>
+        <item>lana@example.com</item>
+    </string-array>
+
+    // Customer Websites
+    <string-array name="customer_websites">
+        <item>www.ahmad.com</item>
+        <item>www.rania.com</item>
+        <item>www.omar.com</item>
+        <item>www.layla.com</item>
+        <item>www.karim.com</item>
+        <item>www.sofia.com</item>
+        <item>www.luna.com</item>
+        <item>www.joe.com</item>
+        <item>www.lana.com</item>
+    </string-array>
+</resources>
